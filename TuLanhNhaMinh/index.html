@@ -1,0 +1,2026 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Tủ Lạnh Nhà Mình — giao diện quản lý thực phẩm trong tủ lạnh." name="description"/>
+<title>
+   Tủ Lạnh Nhà Mình | Tủ lạnh của tôi
+  </title>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="app">
+<header class="workspace-header">
+<div class="workspace-bar">
+<a class="brand" href="index.html">
+<img alt="Biểu tượng tủ lạnh Tủ Lạnh Nhà Mình" height="46" src="assets/logo.svg" width="46"/>
+<span>
+<strong>
+        Tủ Lạnh Nhà Mình
+        
+</strong>
+<small>
+        NHẬT KÝ TỦ LẠNH
+       </small>
+</span>
+</a>
+<nav aria-label="Điều hướng chính">
+<a class="nav-home" href="#overview">
+       Tổng quan
+      </a>
+<a href="#inventory">
+       Thực phẩm
+      </a>
+<a href="#fridge">
+       Ngăn tủ lạnh
+      </a>
+<a href="#priority">
+       Ưu tiên sử dụng
+      </a>
+<a href="#print">
+       In danh sách
+      </a>
+</nav>
+<a class="header-add" href="#add">
+      + Thêm món
+     </a>
+</div>
+</header>
+<main class="main" id="overview">
+<div class="content">
+<div class="dashboard-desk">
+<section aria-labelledby="welcome-title" class="welcome">
+<div>
+<p class="eyebrow">
+         NHẬT KÝ TỦ LẠNH
+        </p>
+<h1 id="welcome-title">
+         Hôm nay tủ có gì?
+        </h1>
+<p>
+         Biết tủ đang có gì, món nào cần dùng trước và từng món nằm ở đâu. Dữ liệu minh họa, không tự cập nhật.
+        </p>
+</div>
+<div class="welcome-actions">
+<span class="snapshot">
+         Dữ liệu minh họa ngày 28/11/2026
+        </span>
+<a class="button primary" href="#add">
+         ＋ Thêm thực phẩm
+        </a>
+</div>
+<div aria-label="Hình minh họa thực phẩm" class="welcome-photos">
+<img alt="Rau cải" class="welcome-food" height="346" loading="lazy" src="assets/foods/rau-cai.jpg" width="346"/>
+<img alt="Dâu tây" class="welcome-food" height="346" loading="lazy" src="assets/foods/dau-tay.jpg" width="346"/>
+<img alt="Cá hồi" class="welcome-food" height="346" loading="lazy" src="assets/foods/ca-hoi.jpg" width="346"/>
+</div>
+</section>
+<section aria-label="Thống kê dữ liệu mẫu" class="stats">
+<article class="stat">
+<div class="stat-top">
+<span>
+          Tổng thực phẩm
+         </span>
+<span class="stat-icon green">
+          ▤
+         </span>
+</div>
+<strong>
+         12
+        </strong>
+<small>
+         4 nhóm thực phẩm
+        </small>
+</article>
+<article class="stat">
+<div class="stat-top">
+<span>
+          Còn hạn
+         </span>
+<span class="stat-icon green">
+          ✓
+         </span>
+</div>
+<strong>
+         08
+        </strong>
+<small>
+         Hạn còn trên 3 ngày
+        </small>
+</article>
+<article class="stat">
+<div class="stat-top">
+<span>
+          Sắp hết hạn
+         </span>
+<span class="stat-icon amber">
+          ◷
+         </span>
+</div>
+<strong>
+         03
+        </strong>
+<small>
+         Trong vòng 0–3 ngày
+        </small>
+</article>
+<article class="stat">
+<div class="stat-top">
+<span>
+          Đã hết hạn
+         </span>
+<span class="stat-icon rose">
+          !
+         </span>
+</div>
+<strong>
+         01
+        </strong>
+<small>
+         Không đưa vào ưu tiên ăn
+        </small>
+</article>
+</section>
+</div>
+<div class="inventory-wrap">
+<input checked="" class="filter-input" id="group-all" name="group" type="radio"/>
+<input class="filter-input" id="group-veg" name="group" type="radio"/>
+<input class="filter-input" id="group-protein" name="group" type="radio"/>
+<input class="filter-input" id="group-drink" name="group" type="radio"/>
+<input class="filter-input" id="group-frozen" name="group" type="radio"/>
+<input checked="" class="filter-input" id="zone-all" name="zone" type="radio"/>
+<input class="filter-input" id="zone-cool" name="zone" type="radio"/>
+<input class="filter-input" id="zone-freeze" name="zone" type="radio"/>
+<input class="filter-input" id="zone-drawer" name="zone" type="radio"/>
+<input class="filter-input" id="zone-door" name="zone" type="radio"/>
+<section aria-label="Quản lý vị trí và hạn sử dụng" class="overview-grid">
+<article class="panel fridge-panel" id="fridge">
+<div class="panel-head">
+<div>
+<p class="eyebrow">
+           FRIDGE MAP
+          </p>
+<h2>
+           Sơ đồ tủ lạnh
+          </h2>
+<p>
+           Chọn một ngăn để lọc danh sách bên dưới.
+          </p>
+</div>
+<a class="text-link" href="#inventory">
+          Xem danh sách ↓
+         </a>
+</div>
+<div class="fridge-frame">
+<div class="fridge-body">
+<label class="fridge-zone cool" for="zone-cool">
+<span class="zone-name">
+            Ngăn mát
+           </span>
+<strong>
+            5 mục
+           </strong>
+<div aria-hidden="true" class="shelf-photos">
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/thit-bo.jpg" width="346"/>
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/trung-ga.jpg" width="346"/>
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/sua-tuoi.jpg" width="346"/>
+</div>
+</label>
+<label class="fridge-zone freeze" for="zone-freeze">
+<span class="zone-name">
+            Ngăn đông
+           </span>
+<strong>
+            3 mục
+           </strong>
+<div aria-hidden="true" class="shelf-photos">
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/ca-hoi.jpg" width="346"/>
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/ha-cao.jpg" width="346"/>
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/banh-dong-lanh.jpg" width="346"/>
+</div>
+</label>
+<label class="fridge-zone drawer" for="zone-drawer">
+<span class="zone-name">
+            Ngăn rau củ
+           </span>
+<strong>
+            3 mục
+           </strong>
+<div aria-hidden="true" class="shelf-photos">
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/rau-cai.jpg" width="346"/>
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/ca-rot.jpg" width="346"/>
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/dau-tay.jpg" width="346"/>
+</div>
+</label>
+<label class="fridge-zone door" for="zone-door">
+<span class="zone-name">
+            Cánh cửa
+           </span>
+<strong>
+            1 mục
+           </strong>
+<div aria-hidden="true" class="shelf-photos">
+<img alt="" class="shelf-food" height="346" loading="lazy" src="assets/foods/nuoc-cam.jpg" width="346"/>
+</div>
+</label>
+</div>
+</div>
+<div class="fridge-footer">
+<span class="muted small">
+          4 khu vực · 12 thực phẩm
+         </span>
+<label class="text-link" for="zone-all">
+          Xóa lọc vị trí
+         </label>
+</div>
+</article>
+<article class="panel priority-panel" id="priority">
+<div class="panel-head">
+<div>
+<p class="eyebrow">
+           EAT FIRST
+          </p>
+<h2>
+           Ưu tiên sử dụng
+          </h2>
+<p>
+           Những món cần chú ý, sắp xếp theo ngày hết hạn.
+          </p>
+</div>
+<span class="attention-count">
+          4 mục
+         </span>
+</div>
+<div class="priority-list">
+<a class="priority-item" href="#FB003">
+<img alt="Dâu tây" class="food-photo" height="346" loading="lazy" src="assets/foods/dau-tay.jpg" width="346"/>
+<span>
+<strong>
+            Dâu tây
+           </strong>
+<small>
+            27/11/2026 · Ngăn rau củ
+           </small>
+</span>
+<span class="status expired">
+<i>
+</i>
+           Đã hết hạn
+          </span>
+<span aria-hidden="true" class="arrow">
+           ›
+          </span>
+</a>
+<a class="priority-item" href="#FB001">
+<img alt="Rau cải" class="food-photo" height="346" loading="lazy" src="assets/foods/rau-cai.jpg" width="346"/>
+<span>
+<strong>
+            Rau cải
+           </strong>
+<small>
+            29/11/2026 · Ngăn rau củ
+           </small>
+</span>
+<span class="status soon">
+<i>
+</i>
+           Sắp hết hạn
+          </span>
+<span aria-hidden="true" class="arrow">
+           ›
+          </span>
+</a>
+<a class="priority-item" href="#FB004">
+<img alt="Thịt bò" class="food-photo" height="346" loading="lazy" src="assets/foods/thit-bo.jpg" width="346"/>
+<span>
+<strong>
+            Thịt bò
+           </strong>
+<small>
+            30/11/2026 · Ngăn mát
+           </small>
+</span>
+<span class="status soon">
+<i>
+</i>
+           Sắp hết hạn
+          </span>
+<span aria-hidden="true" class="arrow">
+           ›
+          </span>
+</a>
+<a class="priority-item" href="#FB007">
+<img alt="Sữa tươi" class="food-photo" height="346" loading="lazy" src="assets/foods/sua-tuoi.jpg" width="346"/>
+<span>
+<strong>
+            Sữa tươi
+           </strong>
+<small>
+            01/12/2026 · Ngăn mát
+           </small>
+</span>
+<span class="status soon">
+<i>
+</i>
+           Sắp hết hạn
+          </span>
+<span aria-hidden="true" class="arrow">
+           ›
+          </span>
+</a>
+</div>
+<p class="priority-note">
+         Mốc 28/11/2026: món quá hạn cần kiểm tra và xử lý, không phải gợi ý dùng. Trạng thái không tự cập nhật.
+        </p>
+</article>
+</section>
+<section aria-labelledby="inventory-title" class="panel inventory" id="inventory">
+<div class="panel-head">
+<div>
+<p class="eyebrow">
+          MY INVENTORY
+         </p>
+<h2 id="inventory-title">
+          Danh sách thực phẩm
+         </h2>
+<p>
+          Có 12 thực phẩm minh họa. Chọn nhóm và ngăn tủ để tìm món bạn cần.
+         </p>
+</div>
+<a class="button secondary" href="#add">
+         ＋ Thêm mục
+        </a>
+</div>
+<div class="filters">
+<div class="filter-row">
+<span>
+          Nhóm
+         </span>
+<div aria-label="Lọc nhóm thực phẩm" class="filter-options" role="group">
+<label for="group-all">
+           Tất cả
+          </label>
+<label for="group-veg">
+           Rau củ &amp; trái cây
+          </label>
+<label for="group-protein">
+           Thịt cá &amp; trứng
+          </label>
+<label for="group-drink">
+           Sữa &amp; đồ uống
+          </label>
+<label for="group-frozen">
+           Đông lạnh &amp; chế biến
+          </label>
+</div>
+</div>
+<div class="filter-row">
+<span>
+          Vị trí
+         </span>
+<div aria-label="Lọc vị trí bảo quản" class="filter-options" role="group">
+<label for="zone-all">
+           Tất cả
+          </label>
+<label for="zone-cool">
+           Ngăn mát
+          </label>
+<label for="zone-freeze">
+           Ngăn đông
+          </label>
+<label for="zone-drawer">
+           Ngăn rau củ
+          </label>
+<label for="zone-door">
+           Cánh cửa
+          </label>
+</div>
+</div>
+</div>
+<div class="table-scroll">
+<table>
+<caption class="sr-only">
+          Danh sách thực phẩm và thông tin bảo quản
+         </caption>
+<thead>
+<tr>
+<th scope="col">
+            Thực phẩm
+           </th>
+<th scope="col">
+            Nhóm
+           </th>
+<th scope="col">
+            Số lượng
+           </th>
+<th scope="col">
+            Vị trí
+           </th>
+<th scope="col">
+            Hạn sử dụng
+           </th>
+<th scope="col">
+            Trạng thái
+           </th>
+<th scope="col">
+            Thao tác
+           </th>
+</tr>
+</thead>
+<tbody>
+<tr class="food-row group-veg zone-drawer" data-status="soon">
+<td>
+<div class="food-name">
+<img alt="Rau cải" class="food-photo" height="346" loading="lazy" src="assets/foods/rau-cai.jpg" width="346"/>
+<span>
+<strong>
+               Rau cải
+              </strong>
+<small>
+               FB001
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Rau củ &amp; trái cây
+           </td>
+<td class="qty">
+            300 g
+           </td>
+<td>
+            Ngăn rau củ
+           </td>
+<td class="date">
+            29/11/2026
+           </td>
+<td>
+<span class="status soon">
+<i>
+</i>
+             Sắp hết hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Rau cải" class="detail-link" href="#FB001">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-veg zone-drawer" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Cà rốt" class="food-photo" height="346" loading="lazy" src="assets/foods/ca-rot.jpg" width="346"/>
+<span>
+<strong>
+               Cà rốt
+              </strong>
+<small>
+               FB002
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Rau củ &amp; trái cây
+           </td>
+<td class="qty">
+            500 g
+           </td>
+<td>
+            Ngăn rau củ
+           </td>
+<td class="date">
+            05/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Cà rốt" class="detail-link" href="#FB002">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-veg zone-drawer" data-status="expired">
+<td>
+<div class="food-name">
+<img alt="Dâu tây" class="food-photo" height="346" loading="lazy" src="assets/foods/dau-tay.jpg" width="346"/>
+<span>
+<strong>
+               Dâu tây
+              </strong>
+<small>
+               FB003
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Rau củ &amp; trái cây
+           </td>
+<td class="qty">
+            1 hộp
+           </td>
+<td>
+            Ngăn rau củ
+           </td>
+<td class="date">
+            27/11/2026
+           </td>
+<td>
+<span class="status expired">
+<i>
+</i>
+             Đã hết hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Dâu tây" class="detail-link" href="#FB003">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-protein zone-cool" data-status="soon">
+<td>
+<div class="food-name">
+<img alt="Thịt bò" class="food-photo" height="346" loading="lazy" src="assets/foods/thit-bo.jpg" width="346"/>
+<span>
+<strong>
+               Thịt bò
+              </strong>
+<small>
+               FB004
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Thịt cá &amp; trứng
+           </td>
+<td class="qty">
+            500 g
+           </td>
+<td>
+            Ngăn mát
+           </td>
+<td class="date">
+            30/11/2026
+           </td>
+<td>
+<span class="status soon">
+<i>
+</i>
+             Sắp hết hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Thịt bò" class="detail-link" href="#FB004">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-protein zone-freeze" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Cá hồi" class="food-photo" height="346" loading="lazy" src="assets/foods/ca-hoi.jpg" width="346"/>
+<span>
+<strong>
+               Cá hồi
+              </strong>
+<small>
+               FB005
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Thịt cá &amp; trứng
+           </td>
+<td class="qty">
+            2 miếng
+           </td>
+<td>
+            Ngăn đông
+           </td>
+<td class="date">
+            15/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Cá hồi" class="detail-link" href="#FB005">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-protein zone-cool" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Trứng gà" class="food-photo" height="346" loading="lazy" src="assets/foods/trung-ga.jpg" width="346"/>
+<span>
+<strong>
+               Trứng gà
+              </strong>
+<small>
+               FB006
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Thịt cá &amp; trứng
+           </td>
+<td class="qty">
+            6 quả
+           </td>
+<td>
+            Ngăn mát
+           </td>
+<td class="date">
+            12/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Trứng gà" class="detail-link" href="#FB006">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-drink zone-cool" data-status="soon">
+<td>
+<div class="food-name">
+<img alt="Sữa tươi" class="food-photo" height="346" loading="lazy" src="assets/foods/sua-tuoi.jpg" width="346"/>
+<span>
+<strong>
+               Sữa tươi
+              </strong>
+<small>
+               FB007
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Sữa &amp; đồ uống
+           </td>
+<td class="qty">
+            2 hộp
+           </td>
+<td>
+            Ngăn mát
+           </td>
+<td class="date">
+            01/12/2026
+           </td>
+<td>
+<span class="status soon">
+<i>
+</i>
+             Sắp hết hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Sữa tươi" class="detail-link" href="#FB007">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-drink zone-cool" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Sữa chua" class="food-photo" height="346" loading="lazy" src="assets/foods/sua-chua.jpg" width="346"/>
+<span>
+<strong>
+               Sữa chua
+              </strong>
+<small>
+               FB008
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Sữa &amp; đồ uống
+           </td>
+<td class="qty">
+            4 hộp
+           </td>
+<td>
+            Ngăn mát
+           </td>
+<td class="date">
+            08/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Sữa chua" class="detail-link" href="#FB008">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-drink zone-door" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Nước cam" class="food-photo" height="346" loading="lazy" src="assets/foods/nuoc-cam.jpg" width="346"/>
+<span>
+<strong>
+               Nước cam
+              </strong>
+<small>
+               FB009
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Sữa &amp; đồ uống
+           </td>
+<td class="qty">
+            1 chai
+           </td>
+<td>
+            Cánh cửa
+           </td>
+<td class="date">
+            06/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Nước cam" class="detail-link" href="#FB009">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-frozen zone-freeze" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Há cảo" class="food-photo" height="346" loading="lazy" src="assets/foods/ha-cao.jpg" width="346"/>
+<span>
+<strong>
+               Há cảo
+              </strong>
+<small>
+               FB010
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Đông lạnh &amp; chế biến
+           </td>
+<td class="qty">
+            1 túi
+           </td>
+<td>
+            Ngăn đông
+           </td>
+<td class="date">
+            28/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Há cảo" class="detail-link" href="#FB010">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-frozen zone-cool" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Xúc xích" class="food-photo" height="346" loading="lazy" src="assets/foods/xuc-xich.jpg" width="346"/>
+<span>
+<strong>
+               Xúc xích
+              </strong>
+<small>
+               FB011
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Đông lạnh &amp; chế biến
+           </td>
+<td class="qty">
+            1 gói
+           </td>
+<td>
+            Ngăn mát
+           </td>
+<td class="date">
+            02/12/2026
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Xúc xích" class="detail-link" href="#FB011">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+<tr class="food-row group-frozen zone-freeze" data-status="ok">
+<td>
+<div class="food-name">
+<img alt="Bánh đông lạnh" class="food-photo" height="346" loading="lazy" src="assets/foods/banh-dong-lanh.jpg" width="346"/>
+<span>
+<strong>
+               Bánh đông lạnh
+              </strong>
+<small>
+               FB012
+              </small>
+</span>
+</div>
+</td>
+<td>
+            Đông lạnh &amp; chế biến
+           </td>
+<td class="qty">
+            2 hộp
+           </td>
+<td>
+            Ngăn đông
+           </td>
+<td class="date">
+            10/01/2027
+           </td>
+<td>
+<span class="status ok">
+<i>
+</i>
+             Còn hạn
+            </span>
+</td>
+<td>
+<a aria-label="Xem chi tiết Bánh đông lạnh" class="detail-link" href="#FB012">
+             Chi tiết
+             <span aria-hidden="true">
+              ↗
+             </span>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="empty">
+        Không có thực phẩm phù hợp với hai bộ lọc hiện tại. Chọn “Tất cả” để xem lại.
+       </p>
+<div class="table-footer">
+<span>
+         Trạng thái dựa trên mốc dữ liệu cố định.
+        </span>
+<a class="text-link" href="#print">
+         Hướng dẫn in ↗
+        </a>
+</div>
+</section>
+</div>
+<section aria-labelledby="form-title" class="panel form-panel" id="add">
+<div class="form-intro">
+<p class="eyebrow">
+        ADD TO FRIDGE
+       </p>
+<h2 id="form-title">
+        Thêm thực phẩm
+       </h2>
+<p>
+        Điền thông tin thực phẩm bạn muốn theo dõi.
+       </p>
+<div class="note">
+<strong>
+         Chế độ thực hành
+        </strong>
+<p>Biểu mẫu kiểm tra trường bắt buộc, có thể chọn thêm ảnh minh họa (không bắt buộc) và mở trang xác nhận. Không lưu hoặc thay đổi danh sách.</p>
+</div>
+</div>
+<form action="form-result.html" class="form-grid" method="get">
+<div class="field">
+<label for="food-name">
+         Tên thực phẩm
+         <b>
+          *
+         </b>
+</label>
+<input id="food-name" maxlength="80" name="food_name" placeholder="VD: Táo" required="" type="text"/>
+</div>
+<div class="field">
+<label for="food-group">
+         Nhóm
+         <b>
+          *
+         </b>
+</label>
+<select id="food-group" name="group" required="">
+<option value="">
+          Chọn nhóm
+         </option>
+<option value="veg">
+          Rau củ &amp; trái cây
+         </option>
+<option value="protein">
+          Thịt cá &amp; trứng
+         </option>
+<option value="drink">
+          Sữa &amp; đồ uống
+         </option>
+<option value="frozen">
+          Đông lạnh &amp; chế biến
+         </option>
+</select>
+</div>
+<div class="field">
+<label for="amount">
+         Số lượng
+         <b>
+          *
+         </b>
+</label>
+<input id="amount" min="0.01" name="quantity" placeholder="2" required="" step="0.01" type="number"/>
+</div>
+<div class="field">
+<label for="unit">
+         Đơn vị
+         <b>
+          *
+         </b>
+</label>
+<select id="unit" name="unit" required="">
+<option value="">
+          Chọn đơn vị
+         </option>
+<option>
+          g
+         </option>
+<option>
+          kg
+         </option>
+<option>
+          ml
+         </option>
+<option>
+          lít
+         </option>
+<option>
+          quả
+         </option>
+<option>
+          hộp
+         </option>
+<option>
+          túi
+         </option>
+<option>
+          chai
+         </option>
+<option>
+          miếng
+         </option>
+<option>
+          gói
+         </option>
+</select>
+</div>
+<div class="field">
+<label for="purchase">
+         Ngày mua
+         <b>
+          *
+         </b>
+</label>
+<input id="purchase" name="purchase" required="" type="date"/>
+</div>
+<div class="field">
+<label for="expiry">
+         Hạn sử dụng
+         <b>
+          *
+         </b>
+</label>
+<input id="expiry" name="expiry" required="" type="date"/>
+</div>
+<fieldset class="field full">
+<legend>
+         Vị trí bảo quản
+         <b>
+          *
+         </b>
+</legend>
+<div class="radio-options">
+<label>
+<input name="storage" required="" type="radio" value="cool"/>
+          Ngăn mát
+         </label>
+<label>
+<input name="storage" required="" type="radio" value="freeze"/>
+          Ngăn đông
+         </label>
+<label>
+<input name="storage" required="" type="radio" value="drawer"/>
+          Ngăn rau củ
+         </label>
+<label>
+<input name="storage" required="" type="radio" value="door"/>
+          Cánh cửa
+         </label>
+</div>
+</fieldset>
+<div class="field full"><label for="food-image">Hình ảnh thực phẩm <small>(không bắt buộc)</small></label><input accept="image/*" id="food-image" name="food_image" type="file"/><small>Bạn có thể chọn ảnh từ máy để minh họa. Biểu mẫu không tải ảnh lên và không lưu dữ liệu sau khi gửi.</small></div><div class="field full">
+<label for="notes">
+         Ghi chú
+        </label>
+<textarea id="notes" maxlength="400" name="notes" placeholder="Thông tin bảo quản, hạn sau khi mở bao bì..." rows="3"></textarea>
+</div>
+<div class="form-actions full">
+<button class="button secondary" type="reset">
+         Làm mới
+        </button>
+<button class="button primary" type="submit">
+         Gửi thông tin →
+        </button>
+</div>
+</form>
+</section>
+<section class="panel print-panel" id="print">
+<div>
+<p class="eyebrow">
+        PRINT LIST
+       </p>
+<h2>
+        In danh sách thực phẩm
+       </h2>
+<p>
+        Nhấn Ctrl + P (Windows) hoặc Command + P (macOS), chọn in hoặc lưu PDF. Chế độ in hiển thị đủ 12 bản ghi, kể cả khi đang lọc.
+       </p>
+</div>
+<div aria-hidden="true" class="print-key">
+       Ctrl
+       <span>
+        +
+       </span>
+       P
+      </div>
+</section>
+<footer>
+<span>
+       Tủ Lạnh Nhà Mình · Tủ lạnh gọn gàng – Bữa ăn an tâm.
+      </span>
+<span>
+       Ứng dụng minh họa HTML5 &amp; CSS · 2026
+      </span>
+</footer>
+</div>
+</main>
+</div>
+<section aria-label="Chi tiết Rau cải" class="modal" id="FB001">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Rau cải" class="food-photo" height="346" loading="lazy" src="assets/foods/rau-cai.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB001 · Rau củ &amp; trái cây
+      </p>
+<h2>
+       Rau cải
+      </h2>
+<span class="status soon">
+<i>
+</i>
+       Sắp hết hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       300 g
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn rau củ
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       26/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       29/11/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Để trong hộp hoặc túi sạch ở ngăn rau củ.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Cà rốt" class="modal" id="FB002">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Cà rốt" class="food-photo" height="346" loading="lazy" src="assets/foods/ca-rot.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB002 · Rau củ &amp; trái cây
+      </p>
+<h2>
+       Cà rốt
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       500 g
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn rau củ
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       25/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       05/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Bảo quản riêng trong ngăn rau củ.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Dâu tây" class="modal" id="FB003">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Dâu tây" class="food-photo" height="346" loading="lazy" src="assets/foods/dau-tay.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB003 · Rau củ &amp; trái cây
+      </p>
+<h2>
+       Dâu tây
+      </h2>
+<span class="status expired">
+<i>
+</i>
+       Đã hết hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       1 hộp
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn rau củ
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       23/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       27/11/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Mốc hạn sử dụng đã qua; kiểm tra và loại bỏ theo hướng dẫn an toàn.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Thịt bò" class="modal" id="FB004">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Thịt bò" class="food-photo" height="346" loading="lazy" src="assets/foods/thit-bo.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB004 · Thịt cá &amp; trứng
+      </p>
+<h2>
+       Thịt bò
+      </h2>
+<span class="status soon">
+<i>
+</i>
+       Sắp hết hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       500 g
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn mát
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       27/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       30/11/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Đựng kín, đặt ở kệ thấp để tránh nước thịt tiếp xúc thực phẩm khác.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Cá hồi" class="modal" id="FB005">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Cá hồi" class="food-photo" height="346" loading="lazy" src="assets/foods/ca-hoi.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB005 · Thịt cá &amp; trứng
+      </p>
+<h2>
+       Cá hồi
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       2 miếng
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn đông
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       24/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       15/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Đựng trong bao bì kín, giữ đông theo hướng dẫn trên nhãn.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Trứng gà" class="modal" id="FB006">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Trứng gà" class="food-photo" height="346" loading="lazy" src="assets/foods/trung-ga.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB006 · Thịt cá &amp; trứng
+      </p>
+<h2>
+       Trứng gà
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       6 quả
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn mát
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       25/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       12/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Giữ trong hộp tại ngăn mát theo hướng dẫn bảo quản.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Sữa tươi" class="modal" id="FB007">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Sữa tươi" class="food-photo" height="346" loading="lazy" src="assets/foods/sua-tuoi.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB007 · Sữa &amp; đồ uống
+      </p>
+<h2>
+       Sữa tươi
+      </h2>
+<span class="status soon">
+<i>
+</i>
+       Sắp hết hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       2 hộp
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn mát
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       26/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       01/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Theo dõi hạn sau khi mở hộp theo hướng dẫn của nhà sản xuất.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Sữa chua" class="modal" id="FB008">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Sữa chua" class="food-photo" height="346" loading="lazy" src="assets/foods/sua-chua.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB008 · Sữa &amp; đồ uống
+      </p>
+<h2>
+       Sữa chua
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       4 hộp
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn mát
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       25/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       08/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Giữ lạnh, không để lâu bên ngoài tủ.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Nước cam" class="modal" id="FB009">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Nước cam" class="food-photo" height="346" loading="lazy" src="assets/foods/nuoc-cam.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB009 · Sữa &amp; đồ uống
+      </p>
+<h2>
+       Nước cam
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       1 chai
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Cánh cửa
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       27/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       06/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Đóng kín nắp và tuân thủ hướng dẫn bảo quản trên nhãn.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Há cảo" class="modal" id="FB010">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Há cảo" class="food-photo" height="346" loading="lazy" src="assets/foods/ha-cao.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB010 · Đông lạnh &amp; chế biến
+      </p>
+<h2>
+       Há cảo
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       1 túi
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn đông
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       22/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       28/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Giữ đông theo hướng dẫn trên bao bì.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Xúc xích" class="modal" id="FB011">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Xúc xích" class="food-photo" height="346" loading="lazy" src="assets/foods/xuc-xich.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB011 · Đông lạnh &amp; chế biến
+      </p>
+<h2>
+       Xúc xích
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       1 gói
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn mát
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       21/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       02/12/2026
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Giữ trong bao bì kín; theo dõi hạn sau mở gói.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+<section aria-label="Chi tiết Bánh đông lạnh" class="modal" id="FB012">
+<a aria-label="Đóng chi tiết" class="modal-shade" href="#inventory">
+</a>
+<article class="modal-card">
+<a aria-label="Đóng chi tiết" class="close" href="#inventory">
+     ×
+    </a>
+<div class="modal-heading">
+<img alt="Bánh đông lạnh" class="food-photo" height="346" loading="lazy" src="assets/foods/banh-dong-lanh.jpg" width="346"/>
+<div>
+<p class="eyebrow">
+       FB012 · Đông lạnh &amp; chế biến
+      </p>
+<h2>
+       Bánh đông lạnh
+      </h2>
+<span class="status ok">
+<i>
+</i>
+       Còn hạn
+      </span>
+</div>
+</div>
+<dl class="detail-grid">
+<div>
+<dt>
+       Số lượng
+      </dt>
+<dd>
+       2 hộp
+      </dd>
+</div>
+<div>
+<dt>
+       Vị trí
+      </dt>
+<dd>
+       Ngăn đông
+      </dd>
+</div>
+<div>
+<dt>
+       Ngày mua
+      </dt>
+<dd>
+       20/11/2026
+      </dd>
+</div>
+<div>
+<dt>
+       Hạn sử dụng
+      </dt>
+<dd>
+       10/01/2027
+      </dd>
+</div>
+</dl>
+<div class="note">
+<strong>
+      Ghi chú bảo quản
+     </strong>
+<p>
+      Bảo quản đông lạnh và làm theo hướng dẫn chế biến.
+     </p>
+</div>
+<p class="muted small">
+     Dữ liệu minh họa tại ngày 28/11/2026. Nhãn hạn sử dụng không xác nhận thực phẩm an toàn để ăn.
+    </p>
+<a class="button primary" href="#inventory">
+     Quay về danh sách
+    </a>
+</article>
+</section>
+</body>
+</html>
